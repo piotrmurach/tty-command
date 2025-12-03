@@ -1,5 +1,11 @@
 # Change log
 
+## Unreleased
+
+### Fixed
+* Add missing `class` keyword to README example for custom printers
+* Pass command argument to abstract printer writer method calls
+
 ## [v0.10.1] - 2021-02-14
 
 ### Fixed

@@ -607,7 +607,7 @@ Please see [lib/tty/command/printers/abstract.rb](https://github.com/piotrmurach
 At the very minimum you need to specify the `write` method that will be called during the lifecycle of command execution. The `write` accepts two arguments, first the currently run command instance and second the message to be printed:
 
 ```ruby
-CustomPrinter < TTY::Command::Printers::Abstract
+class CustomPrinter < TTY::Command::Printers::Abstract
   def write(cmd, message)
     puts cmd.to_command + message
   end
